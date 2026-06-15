@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head{
+    width: 100%;
+    min-height: 20vh;
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('./img/324.jpg');
+    background-position: center;
+    background-repeat: none;
+    background-size: cover;
+}
+
+.head h1{
+    font-size: 10rem;
+    font-family: 'Black Ops One';
+    color: rgba(255, 0, 0, 0.856);
+}
+
+
+.navegacion{
+    width: 100%;
+    height: 8vh;
+}
+
+.lista{
+    width: 100%;
+    height: 8vh;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lista li{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 8vh;
+}
+
+.lista li:hover{
+    background: rgb(224, 228, 18);
+    cursor: pointer;
+    transition: all ease 0.4s;
+}
+
+.lista li a{
+    text-decoration: none;
+    color: blue;
+    font-size: 1rem;
+    font-family: sans-serif;
+}
+
+
+
+.seccion{
+ width: 80%;
+    min-height: 100vh;
+    margin: 3rem auto;
+}
+
+.seccion h2{
+    font-size: 2rem;
+    font-family: 
+    'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.seccion_container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 1rem;
+}
+
+.contenido{
+    min-height: 50vh;
+    border: solid 1px rgba(0, 0, 0, 0.664);
+}
+
+.contenido__img{
+     height: 30vh;
+    overflow: hidden;
+}
+
+.contenido__img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.contenido__img img:hover{
+    transform: scale(1.2);
+    transition: all ease 0.3s;
+}
+
+.precio{
+    min-height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.4rem;
+}
+
+.contenido__img img{
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.contenido h3{
+    font-size: 1.5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    
+}
+
+.contenido p{
+    font-size: 1.2rem;
+    
+}
+
+.contenido button{
+    width: 100%;
+    height: 8vh;
+    border: none;
+    background-color: black;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+
+.contenido button:hover{
+    background: rgb(20, 20, 207);
+}
+
+
+.footer{
+    width: 100%;
+    min-height: 20vh;
+    background: url('./img/3431361.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+}
+
+.footer_1{
+    width: 50%;
+    min-height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 1rem;
+}
+
+.footer_2{
+    width: 50%;
+    min-height: 20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 1rem;
+}
+
+.redes{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.redes i{
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+
+.redes i:hover{
+    transform: scale(1.3);
+}
+
+.redes i:nth-child(1){
+    background: #1877F2;
+}
+
+.redes i:nth-child(2){
+    background: #E4405F;
+}
+
+.redes i:nth-child(3){
+     background: #25D366;
+}
+
+.redes i:nth-child(4){
+    background: #FF0000;
+
+}
+
+.redes i:nth-child(5){
+    background: #EA4335;
+
+}
